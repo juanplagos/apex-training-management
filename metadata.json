@@ -1,0 +1,6 @@
+{
+  "name": "Apex Training Management",
+  "description": "Premium training management platform for personal trainers to manage clients, build custom routines, track progress metrics, and preview client loggers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
